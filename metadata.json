@@ -1,0 +1,7 @@
+{
+  "name": "金华威样机管理系统",
+  "description": "高效的样机借用与库存管理平台，支持借用记录追踪、逾期提醒、图片上传及Excel导出。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
